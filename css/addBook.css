@@ -42,7 +42,7 @@
 #bookseriesLabel {
     height: 60px;
     position: absolute;
-    top: -40px;
+    top: -34px;
 }
 
 #boxOne {
@@ -62,6 +62,14 @@
 
 #bookDescription {
     width: 646px;
+    position: relative;
+}
+
+#bookDescriptionLabel {
+    position: absolute;
+    height: 55px;
+    top: -36px;
+    left: 42px;
 }
 
 #buttons {
@@ -201,8 +209,9 @@ input[type="text"] {
 }
 
 #ratingLabel {
-    height: 60px;
+    height: 55px;
     position: absolute;
+    top: -30px;
 }
 
 .ratingDiv {
@@ -323,10 +332,4 @@ input[type="text"] {
 #ratingBox {
     width: auto;
     position: relative;
-}
-
-#ratingLabel {
-    height: 70px;
-    position: absolute;
-    top: -37px;
 }

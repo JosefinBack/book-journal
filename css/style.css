@@ -212,10 +212,11 @@ body {
 
 .bookInfoBox {
     position: absolute;
-    bottom: -42px;
+    bottom: -53px;
     left: 50%;
     transform: translateX(-50%);
     width: max-content;
+    height: 25px;
     max-width: 135px;
     padding: 12px 13px 6px;
 
@@ -402,6 +403,7 @@ body {
 .bigDivStyle {
     display: flex;
     gap: 15px;
+    border-bottom: 1px solid black;
 }
 
 .bookFeelings {

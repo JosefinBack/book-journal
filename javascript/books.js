@@ -400,6 +400,7 @@ function showBookInPopup() {
     let editButton = document.createElement("button");
     editButton.textContent = "Edit";
     editButton.classList.add("buttonInForm");
+    editButton.classList.add("buttonDesign");
 
     editButton.addEventListener("click", function () {
         window.location.href = "addBook.html?edit=" + book.id;
